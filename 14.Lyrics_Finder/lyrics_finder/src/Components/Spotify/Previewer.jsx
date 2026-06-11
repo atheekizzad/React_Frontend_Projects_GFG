@@ -7,9 +7,9 @@ function Previewer(props) {
   const [loading, setLoading] = useState(false);
   const [embedPlayer, setembedPlayer] = useState(null);
 
-  const clientID = "00f49f3a78df45b48210d1bee6a61c22";
-  const clientSecret = "d4ff5bf66ac54f979216cec6ff5f2ac0";
-
+  const clientID = "Process.env.id";
+  const clientSecret = "Process.env.secret";
+  
   async function getAccessToken() {
     try {
       const res = await fetch(
