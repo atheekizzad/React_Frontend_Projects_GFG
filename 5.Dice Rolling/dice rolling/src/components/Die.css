@@ -1,0 +1,50 @@
+/* Die.css File */
+/* Styling each Die */
+.Die {
+    font-size: 6em;  /* Reduce size to fit more appropriately in a row */
+    padding: 0.25em;
+    color: slateblue;
+    display: inline-flex; /* Ensure die elements stay on the same line */
+    justify-content: center;
+    align-items: center;
+    width: 1em;  /* Optional: Set specific width for each die */
+    height: 1em; /* Optional: Set specific height */
+}
+
+/* Applying Animation */
+.Die-shaking {
+    animation-name: wobble;
+    animation-duration: 1s;
+}
+
+/* Setting Animation effect to the 
+     dice using css keyframe */
+@keyframes wobble {
+    from {
+        transform: translate3d(0, 0, 0);
+    }
+
+    15% {
+        transform: translate3d(-25%, 0, 0) rotate3d(0, 0, 1, -5deg);
+    }
+
+    30% {
+        transform: translate3d(20%, 0, 0) rotate3d(0, 0, 1, 3deg);
+    }
+
+    45% {
+        transform: translate3d(-15%, 0, 0) rotate3d(0, 0, 1, -3deg);
+    }
+
+    60% {
+        transform: translate3d(10%, 0, 0) rotate3d(0, 0, 1, 2deg);
+    }
+
+    75% {
+        transform: translate3d(-5%, 0, 0) rotate3d(0, 0, 1, -1deg);
+    }
+
+    to {
+        transform: translate3d(0, 0, 0);
+    }
+}

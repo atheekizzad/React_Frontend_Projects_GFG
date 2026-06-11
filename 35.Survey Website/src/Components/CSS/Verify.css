@@ -1,0 +1,84 @@
+.verify-container {
+  height: 100vh;
+  width: 100vw;
+  background-image: url("https://images.unsplash.com/photo-1496307042754-b4aa456c4a2d?auto=format&fit=crop&w=1470&q=80");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+.verify-card {
+  background: rgba(0, 0, 0, 0.7);
+  backdrop-filter: blur(10px);
+  padding: 40px;
+  max-width: 600px;
+  width: 90%;
+  border-radius: 16px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.4);
+  color: #ffffff;
+  text-align: center;
+}
+
+.verify-card h2 {
+  font-size: 32px;
+  margin-bottom: 28px;
+  color: #ffffff;
+}
+
+.verify-section {
+  margin-bottom: 28px;
+  text-align: left;
+}
+
+.verify-section p {
+  margin: 12px 0;
+  font-size: 20px;
+  font-weight: 500;
+  letter-spacing: 0.5px;
+  color: #ffffff;
+}
+
+.verify-buttons {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 32px;
+}
+
+.verify-buttons button {
+  padding: 12px 28px;
+  font-size: 17px;
+  font-weight: 600;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.verify-buttons button[type="submit"] {
+  background-color: #28a745;
+  color: #fff;
+}
+
+.verify-buttons button[type="submit"]:hover {
+  background-color: #218838;
+}
+
+.verify-buttons button:not([type="submit"]) {
+  background-color: #6c757d;
+  color: #fff;
+}
+
+.verify-buttons button:not([type="submit"]):hover {
+  background-color: #5a6268;
+}
+
+.loading-text {
+  font-size: 20px;
+  color: #f0f0f0;
+}

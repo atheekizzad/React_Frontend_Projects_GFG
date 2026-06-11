@@ -1,0 +1,36 @@
+/* Center everything */
+.flip-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+.new{
+    display: flex;
+    gap: 1em;
+}
+
+/* Toss Button */
+.flip-button {
+    margin-top: 20px;
+    padding: 12px 24px;
+    font-size: 18px;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s ease-in-out;
+}
+
+/* Idle state */
+.idle {
+    background-color: green;
+}
+
+/* Tossing state */
+.tossing {
+    background-color: darkgray;
+    cursor: not-allowed;
+    opacity: 0.7;
+}

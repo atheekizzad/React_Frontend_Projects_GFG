@@ -1,0 +1,101 @@
+/* General styling for the quiz container */
+.quiz-container {
+  width: 100%;
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 20px;
+  background-color: #f4f4f9;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.question {
+  font-size: 1.2em;
+  font-weight: bold;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+/* Option styling */
+.option-container {
+  display: flex;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+input[type="radio"] {
+  margin-right: 10px;
+}
+
+label {
+  font-size: 1em;
+  color: #555;
+}
+
+.quiz-button {
+  background-color: #4CAF50;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  font-size: 1em;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.quiz-button:hover {
+  background-color: #45a049;
+}
+
+button:disabled {
+  background-color: #ccc;
+  cursor: not-allowed;
+}
+
+/* Previous and Next buttons styling */
+button {
+  background-color: #007bff;
+  color: white;
+  padding: 10px 15px;
+  margin-top: 10px;
+  margin-right: 10px;
+  font-size: 1em;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+button:hover {
+  background-color: #0056b3;
+}
+
+button:disabled {
+  background-color: #ccc;
+  cursor: not-allowed;
+}
+
+/* Score message styling */
+.score-message {
+  font-size: 1.5em;
+  font-weight: bold;
+  color: #28a745;
+  text-align: center;
+  margin-top: 20px;
+}
+
+/* Mobile responsiveness */
+@media (max-width: 768px) {
+  .quiz-container {
+    padding: 10px;
+  }
+
+  .question {
+    font-size: 1em;
+  }
+
+  .quiz-button, button {
+    width: 100%;
+    margin: 5px 0;
+  }
+}

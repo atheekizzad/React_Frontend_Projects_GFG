@@ -1,0 +1,8 @@
+{
+  "name": "Abdhul Atheek Moahmmed Izzad",
+  "email": "atheekizzad@gmail.com",
+  "contact": "0760412223",
+  "profession": "Software Engineer",
+  "interests": "Full Stack Development",
+  "media": "LinkedIn"
+}

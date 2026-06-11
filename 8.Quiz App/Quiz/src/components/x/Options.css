@@ -1,0 +1,42 @@
+/* Styling for the options container */
+.options-container {
+    display: flex;
+    flex-direction: column;  /* Align items vertically */
+    gap: 10px;  /* Space between radio buttons */
+    padding: 10px;  /* Padding around the container */
+  }
+  
+  /* Each radio button item (input + label) */
+  .option-item {
+    display: flex;  /* Align the radio button and label horizontally */
+    align-items: center;  /* Vertically center the radio button and label */
+    gap: 8px;  /* Space between radio button and label */
+    font-size: 16px;  /* Adjust the font size */
+    margin: 5px 0;  /* Margin between items */
+  }
+  
+  /* Style for the radio input */
+  .radio-input {
+    accent-color: #007bff;  /* Change the color of the radio button */
+    width: 20px;  /* Set the size of the radio button */
+    height: 20px;  /* Set the size of the radio button */
+  }
+  
+  /* Style for the radio label */
+  .radio-label {
+    font-size: 16px;  /* Adjust the font size of the label */
+    color: #333;  /* Dark gray color for text */
+    cursor: pointer;  /* Change the cursor to pointer when hovering over the label */
+  }
+  
+  /* Add hover effect on the label */
+  .radio-label:hover {
+    color: #007bff;  /* Change text color when hovered */
+    font-weight: bold;  /* Make the label bold on hover */
+  }
+  
+  /* Add a focus style to the radio button */
+  .radio-input:focus {
+    outline: 3px solid #007bff;  /* Blue outline when the radio button is focused */
+  }
+  

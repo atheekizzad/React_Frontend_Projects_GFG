@@ -1,0 +1,33 @@
+/* NameGen.css */
+
+/* Style for the Header component */
+.header-container {
+    text-align: center;
+    background-color: #f4f4f4; /* Light background color */
+    padding: 20px 0; /* Padding on top and bottom */
+    border-radius: 8px; /* Rounded corners */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* Soft shadow effect */
+    margin-bottom: 30px; /* Space below the header */
+    width: 100%;
+    max-width: 600px; /* Limit the width on larger screens */
+    margin-left: auto;
+    margin-right: auto; /* Center the header */
+    transition: transform 0.3s ease; /* Smooth transition for position change */
+  }
+  
+  .header-container h3 {
+    font-size: 24px; /* Font size for the header text */
+    font-weight: 700; /* Bold font */
+    color: #333; /* Dark text color */
+    text-transform: uppercase; /* Capitalize the text */
+    letter-spacing: 2px; /* Add some spacing between the letters */
+    margin: 0;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+  }
+  
+  /* When headerposition is false, move header upwards */
+  .header-up {
+    transform: translateY(-30px); /* Moves the header up */
+    margin-bottom: 10px; /* Adjust bottom margin when header moves up */
+  }
+  

@@ -1,0 +1,22 @@
+.rotate {
+    animation: toss-animation 2s ease-in-out forwards;
+  }
+  
+  @keyframes toss-animation {
+    0% {
+      transform: rotateY(0deg) translateY(0);
+    }
+    25% {
+      transform: rotateY(180deg) translateY(-80px);
+    }
+    50% {
+      transform: rotateY(360deg) translateY(-160px);
+    }
+    75% {
+      transform: rotateY(540deg) translateY(-80px);
+    }
+    100% {
+      transform: rotateY(var(--final-rotation)) translateY(0);
+    }
+  }
+  

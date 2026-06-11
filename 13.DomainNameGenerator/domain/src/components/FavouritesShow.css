@@ -1,0 +1,53 @@
+/* Container for the favourites section */
+.favourites-container {
+    background-color: #f9f9f9; /* Light background color */
+    padding: 20px; /* Padding around the entire section */
+    border-radius: 8px; /* Rounded corners */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Slight shadow for depth */
+    margin-top: 20px; /* Space between sections */
+    width: 80%; /* You can adjust this as needed */
+    max-width: 600px; /* Max width for a nice responsive look */
+    margin-left: auto;
+    margin-right: auto;
+  }
+  
+  /* Title for the favourites section */
+  .favourites-title {
+    font-size: 24px; /* Larger font size for the title */
+    font-weight: bold; /* Bold text */
+    color: #333; /* Dark color for the text */
+    margin-bottom: 10px; /* Space below the title */
+    text-align: center; /* Center the title */
+  }
+  
+  /* List style */
+  .favourites-list {
+    list-style-type: none; /* Remove default list bullets */
+    padding: 0; /* Remove default padding */
+  }
+  
+  /* Style for each favourite item */
+  .favourite-item {
+    background-color: #ffffff; /* White background for each item */
+    color: #555; /* Light grey color for text */
+    font-size: 18px; /* Slightly larger font size */
+    padding: 10px 15px; /* Padding for spacing */
+    margin-bottom: 8px; /* Space between items */
+    border-radius: 5px; /* Rounded corners */
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); /* Subtle shadow for items */
+    transition: transform 0.2s ease-in-out; /* Smooth hover effect */
+  }
+  
+  /* Hover effect for each item */
+  .favourite-item:hover {
+    transform: scale(1.05); /* Slightly grow the item on hover */
+    background-color: #f1f1f1; /* Light grey background on hover */
+  }
+  
+  /* Responsive styles */
+  @media (max-width: 768px) {
+    .favourites-container {
+      width: 90%; /* Take more space on smaller screens */
+    }
+  }
+  

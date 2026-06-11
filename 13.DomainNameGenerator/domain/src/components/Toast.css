@@ -1,0 +1,47 @@
+/* Toast container to ensure it positions multiple toasts */
+.toast-container {
+    position: fixed; /* Fix it on the screen */
+    z-index: 9999; /* Ensure it's above other content */
+  }
+  
+  /* Copied message will appear at the top-right corner */
+  .copied-message {
+    position: fixed;
+    top: 20px; /* Distance from the top */
+    right: 20px; /* Distance from the right */
+    background-color: rgba(0, 128, 0, 0.8); /* Green background */
+    color: white;
+    font-weight: bold;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-size: 16px;
+    opacity: 1;
+    animation: fadeOut 2s ease-out forwards; /* Fade-out effect for Copied */
+    margin-bottom: 10px; /* Space between messages */
+  }
+  
+  /* Added to Favorites message will appear below the Copied message */
+  .added-message {
+    position: fixed;
+    top: 80px; /* 60px below the copied message (adjust as needed) */
+    right: 20px; /* Distance from the right */
+    background-color: rgba(255, 165, 0, 0.8); /* Orange background */
+    color: white;
+    font-weight: bold;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-size: 16px;
+    opacity: 1;
+    animation: fadeOut 2s ease-out forwards; /* Fade-out effect for Added */
+  }
+  
+  /* Keyframe for fade-out effect */
+  @keyframes fadeOut {
+    0% {
+      opacity: 1;
+    }
+    100% {
+      opacity: 0;
+    }
+  }
+  

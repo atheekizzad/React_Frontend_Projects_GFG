@@ -1,0 +1,50 @@
+/* Shows each die in one row horizontally */
+.RollDice-container {
+    display: flex;
+    justify-content: center;   /* Center the dice horizontally */
+    align-items: center;       /* Center the dice vertically */
+    gap: 1em;                  /* Optional: Adds space between the dice */
+    margin-bottom: 2em;        /* Optional: Adds some space between dice and button */
+}
+
+/* Make sure the RollDice container centers everything vertically and horizontally */
+.RollDice {
+    display: flex;
+    flex-flow: column nowrap;
+    min-height: 100vh;          /* Ensures the height covers the screen */
+    justify-content: center;    /* Center the container vertically */
+    align-items: center;       /* Center horizontally */
+}
+
+
+/* Styling rolldice button */
+.RollDice button {
+    width: 15em;
+    padding: 1.5em;
+    border: 0px;
+    border-radius: 10px;
+    color: white;
+    background-color: black;
+    margin-top: 3em;
+    align-self: center;
+}
+
+/* Setting hover effect on button */
+.RollDice button:hover {
+    cursor: pointer;
+    background-color: rgb(34, 33, 33);
+}
+
+/* Styling for the rolling state of the button */
+.rolling {
+    border: 0px;
+    border-radius: 10px;
+    background-color: darkslateblue !important;
+    opacity: 0.7;
+}
+
+/* Styling for the idle state of the button */
+.idle {
+    background-color: green;
+    color: white;
+}

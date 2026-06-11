@@ -1,0 +1,98 @@
+/* Main card container */
+.card-link {
+  background-color: #fff;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  width: 250px;
+  margin: 20px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  transition: transform 0.2s ease-in-out;
+}
+
+/* Hover effect for the card */
+.card-link:hover {
+  transform: scale(1.05);
+}
+
+/* Styling for the domain name link */
+.result-name {
+  display: block;
+  text-decoration: none;
+  font-size: 16px;
+  color: #333;
+  margin-bottom: 15px;
+  padding: 10px;
+  border-radius: 5px;
+  transition: background-color 0.3s ease;
+}
+
+.result-name:hover {
+  background-color: #f0f0f0;
+}
+
+.result-name div {
+  font-weight: bold;
+  color: #007bff;
+}
+
+/* Button container and styling */
+.result-name-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+}
+
+.button-container {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  margin-top: 10px;
+}
+
+.copybutton, .favourite {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background-color 0.3s ease;
+  display: inline-block;
+  width: 48%;
+}
+
+.copybutton:hover, .favourite:hover {
+  background-color: #0056b3;
+}
+
+/* Toast Notification - "Copied!" message */
+.copied-message {
+  position: fixed; /* Position relative to the screen */
+  top: 20px; /* Distance from top */
+  right: 20px; /* Distance from right */
+  background-color: green;
+  color: white;
+  font-weight: bold;
+  padding: 10px 20px;
+  border-radius: 5px;
+  font-size: 16px;
+  z-index: 9999; /* Ensure it's on top of other elements */
+  opacity: 1;
+  transition: opacity 0.5s ease-out; /* Smooth fade-out */
+}
+
+/* Optional: Adding fade-out effect for the "Copied!" message */
+@keyframes fadeOut {
+  0% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+  }
+}

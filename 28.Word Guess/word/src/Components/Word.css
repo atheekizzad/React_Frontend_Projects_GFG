@@ -1,0 +1,141 @@
+/* Word.css */
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body {
+  height: 100%;
+  width: 100%;
+  font-family: "Segoe UI", Roboto, sans-serif;
+  background: linear-gradient(to right, #f0f4f8, #e2e8f0);
+}
+
+#root {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.app-wrapper {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 2rem;
+}
+
+.word-game-container {
+  width: 100%;
+  max-width: 700px;
+  background: #ffffff;
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.word-game-container h1 {
+  font-size: 36px;
+  color: #1e293b;
+  margin-bottom: 20px;
+}
+
+.word-game-container h2,
+.word-game-container h3,
+.word-game-container h4 {
+  color: #334155;
+  margin: 12px 0;
+}
+
+.letter-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  margin: 20px 0;
+}
+
+.word-game-container button {
+  padding: 10px 14px;
+  font-size: 16px;
+  font-weight: 500;
+  border: none;
+  border-radius: 10px;
+  background-color: #3b82f6;
+  color: white;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.word-game-container button:hover:not(:disabled) {
+  background-color: #2563eb;
+}
+
+.word-game-container button:disabled {
+  background-color: #9ca3af;
+  cursor: not-allowed;
+}
+
+.controls {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.status {
+  margin-top: 20px;
+  font-size: 18px;
+  font-weight: bold;
+  color: #111827;
+}
+
+.score-info {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 30px;
+  padding: 0 10px;
+  font-size: 16px;
+  color: #475569;
+}
+.answer-box {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin: 20px 0;
+  flex-wrap: wrap;
+}
+
+.letter-slot {
+  width: 40px;
+  height: 50px;
+  border: 2px solid #3b82f6;
+  border-radius: 6px;
+  font-size: 24px;
+  font-weight: bold;
+  color: #1e3a8a;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #eff6ff;
+}
+.status {
+  font-size: 18px;
+  margin-top: 16px;
+  font-weight: bold;
+}
+
+.status.correct {
+  color: green;
+}
+
+.status.wrong {
+  color: red;
+}
+
+.status.game-over {
+  color: #b91c1c;
+}

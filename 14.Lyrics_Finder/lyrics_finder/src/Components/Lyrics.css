@@ -1,0 +1,105 @@
+/* General container for Lyrics component */
+.container {
+  font-family: Arial, sans-serif;
+  padding: 20px;
+  margin-left: 400px;
+  margin-right: 450px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: #f4f4f4;
+  border-radius: 19px;
+}
+
+/* Title Styling */
+.title {
+  color: #007bff;
+  font-size: 2em;
+  margin-bottom: 20px;
+}
+
+/* Input Group */
+.input-group {
+  display: flex;
+  flex-direction: column;
+  width: 50%;
+  max-width: 500px;
+  margin-bottom: 20px;
+}
+
+/* Label Styling */
+.label {
+  text-align: left;
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+
+/* Input Field Styling */
+.input-field {
+  padding: 10px;
+  border-radius: 5px;
+  border: 1px solid #ddd;
+  font-size: 1em;
+  margin-bottom: 15px;
+  width: 100%;
+}
+
+/* Button Styling */
+.search-btn {
+  padding: 10px 20px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-size: 1em;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.search-btn:hover {
+  background-color: #0056b3;
+}
+
+/* Flexbox container for suggestions and preview sections */
+.content-wrapper {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px; /* Adds space between the two sections */
+  width: 100%;
+  max-width: 1200px;
+  margin-top: 30px;
+}
+
+/* Additional styling for suggestions and preview sections */
+.suggestions-container {
+  flex: 1;  /* This allows the suggestions container to take available space */
+}
+
+.preview-container {
+  flex: 1;  /* This ensures the preview container takes available space */
+}
+  
+/* Error and Loading Text */
+.loading {
+  font-size: 1.2em;
+  color: #007bff;
+}
+
+.error {
+  color: red;
+  font-size: 1.1em;
+  margin-top: 10px;
+}
+
+.lyrics {
+  white-space: pre-wrap;
+  word-wrap: break-word;
+  background-color: #f7f7f7;
+  padding: 10px;
+  border-radius: 5px;
+  margin-top: 20px;
+  text-align: left;
+  font-size: 1.1em;
+  max-height: 300px;
+  overflow-y: auto;
+}

@@ -1,0 +1,139 @@
+/* === RESET & BASE === */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #0a0a0a; /* Deep black background */
+  color: #ffffff;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.6;
+}
+
+/* === MAIN CONTAINER === */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+/* === SEARCH SECTION === */
+.search-box {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 30px;
+}
+
+input[type="text"] {
+  padding: 12px 15px;
+  width: 300px;
+  max-width: 80%;
+  border: none;
+  border-radius: 8px;
+  background-color: #1a1a2e;
+  color: #ffffff;
+  font-size: 16px;
+  box-shadow: 0 0 10px rgba(0, 153, 255, 0.1);
+}
+
+input[type="text"]::placeholder {
+  color: #999;
+}
+
+button {
+  padding: 12px 24px;
+  font-size: 16px;
+  background-color: #0d47a1; /* Navy blue */
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  box-shadow: 0 0 10px rgba(13, 71, 161, 0.5);
+  transition: background-color 0.3s ease;
+}
+
+button:hover {
+  background-color: #1565c0;
+}
+
+/* === MOVIE GRID === */
+.movie-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+}
+
+/* === MOVIE CARD === */
+.movie-item {
+  background-color: #0d1b2a; /* Dark navy */
+  width: 240px;
+  border-radius: 16px;
+  padding: 20px 15px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.6);
+  transition: all 0.3s ease;
+}
+
+.movie-item h3 {
+  font-size: 18px;
+  color: #fff;
+  margin-bottom: 10px;
+}
+
+/* === POSTER === */
+.movie-poster {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(0, 153, 255, 0.15);
+  transition: box-shadow 0.3s ease;
+}
+
+.movie-poster:hover {
+  box-shadow: 0 0 20px rgba(0, 153, 255, 0.3);
+}
+
+/* === DETAILS === */
+.movie-details {
+  margin-top: 12px;
+  font-size: 14px;
+  color: #ccc;
+  border-top: 1px solid #334;
+  padding-top: 10px;
+  line-height: 1.4;
+}
+
+/* === FOOTER (OPTIONAL) === */
+footer {
+  margin-top: 60px;
+  text-align: center;
+  font-size: 14px;
+  color: #666;
+  padding: 20px;
+  border-top: 1px solid #222;
+}
+
+/* === RESPONSIVE === */
+@media (max-width: 768px) {
+  .movie-item {
+    width: 90%;
+  }
+
+  .search-box {
+    flex-direction: column;
+  }
+
+  input[type="text"] {
+    width: 100%;
+  }
+
+  button {
+    width: 100%;
+  }
+}

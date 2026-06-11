@@ -1,0 +1,18 @@
+/* Make the container a flexbox to align items in a row */
+.container {
+    display: flex;
+    justify-content: center;  /* Center the components horizontally */
+    align-items: center;      /* Align items vertically */
+    gap: 3em;                 /* Add spacing between them */
+    margin-top: 2em;
+}
+
+/* Optional: Style the App container */
+.App {
+    text-align: center;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}

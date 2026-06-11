@@ -1,0 +1,141 @@
+/* BasicInfo.css - Dark theme with background image */
+
+.basicinfo-container {
+  max-width: 450px;
+  margin: 40px auto;
+  padding: 30px 25px;
+  background-color: rgba(0, 0, 0, 0.75); /* semi-transparent black */
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.9);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #eee;
+  position: relative;
+  z-index: 1;
+}
+
+/* Background image on the whole body */
+body {
+  margin: 0;
+  min-height: 100vh;
+  background-image: url("https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1470&q=80");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Optional overlay behind container for better contrast */
+body::before {
+  content: "";
+  position: fixed;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: rgba(0, 0, 0, 0.6);
+  z-index: 0;
+}
+
+.form-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.form-header h2 {
+  margin: 0;
+  font-weight: 700;
+  font-size: 1.8rem;
+  color: #fff;
+}
+
+.form-header button {
+  background-color: #222;
+  border: 1.5px solid #555;
+  color: #eee;
+  padding: 8px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background-color 0.3s ease, border-color 0.3s ease;
+}
+
+.form-header button:hover {
+  background-color: #555;
+  border-color: #bbb;
+}
+
+.basicinfo-form {
+  display: flex;
+  flex-direction: column;
+}
+
+.basicinfo-form label {
+  margin-bottom: 8px;
+  font-weight: 600;
+  color: #ddd;
+  font-size: 1rem;
+}
+
+.basicinfo-form input {
+  padding: 10px 12px;
+  margin-bottom: 20px;
+  font-size: 1rem;
+  border: 1.8px solid #444;
+  border-radius: 6px;
+  background-color: #222;
+  color: #eee;
+  transition: border-color 0.3s ease, background-color 0.3s ease;
+}
+
+.basicinfo-form input::placeholder {
+  color: #888;
+}
+
+.basicinfo-form input:focus {
+  border-color: #0099ff;
+  outline: none;
+  background-color: #111;
+}
+
+.alert-msg {
+  color: #ff6b6b; /* bright red */
+  font-weight: 700;
+  margin-bottom: 20px;
+  text-align: center;
+  font-size: 1.1rem;
+}
+
+.basicinfo-buttons {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.basicinfo-button {
+  background-color: #0099ff;
+  border: none;
+  color: white;
+  padding: 12px 25px;
+  border-radius: 7px;
+  font-size: 1.1rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.basicinfo-button:hover {
+  background-color: #007acc;
+}
+
+/* Responsive */
+@media (max-width: 500px) {
+  .basicinfo-container {
+    margin: 20px;
+    padding: 20px 15px;
+  }
+  .form-header h2 {
+    font-size: 1.5rem;
+  }
+  .basicinfo-button {
+    width: 100%;
+  }
+}

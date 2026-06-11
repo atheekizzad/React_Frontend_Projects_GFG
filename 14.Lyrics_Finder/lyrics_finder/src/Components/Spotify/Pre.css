@@ -1,0 +1,83 @@
+/* Previewer container */
+.preview-container {
+    font-family: Arial, sans-serif;
+    width: 300px;
+    max-width: 500px;
+    margin-right: 50px;
+    padding: 40px;  /* Increased padding for vertical space */
+    background-color: #fff;
+    border-radius: 12px;  /* Slightly rounder corners */
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1); /* Slightly bigger shadow */
+    text-align: center;
+    height: auto;
+    min-height: 400px; /* Ensuring there's enough space vertically */
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    
+    position: fixed; /* Position fixed to the right side of the screen */
+    right: 0; /* Align to the right edge of the screen */
+    top: 30px; /* Add some space from the top */
+    z-index: 1000; /* Make sure it's on top */
+}
+
+/* Style for the button */
+button {
+    padding: 15px 30px; /* Bigger padding for a more prominent button */
+    background-color: #1db954; /* Spotify green */
+    color: white;
+    border: none;
+    border-radius: 6px;  /* Slightly rounder corners */
+    font-size: 18px;  /* Larger text */
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.3s;  /* Added transform for button effect */
+    margin-top: 20px; /* Extra space above the button */
+}
+
+button:disabled {
+    background-color: #b3b3b3;
+    cursor: not-allowed;
+}
+
+button:hover:not(:disabled) {
+    background-color: #1ed760; /* Lighter green on hover */
+    transform: scale(1.05); /* Button enlarges slightly on hover */
+}
+
+/* Style for the audio player */
+audio {
+    margin-top: 30px; /* Added more space above the audio player */
+    width: 100%;
+    max-width: 500px;
+    border-radius: 6px;
+    height: 50px; /* Defined height for the player */
+}
+
+/* Embed player iframe */
+iframe {
+    margin-top: 30px;
+  /* Added more space above the embed player */
+    border: none;
+    border-radius: 10px; /* Slightly rounder corners */
+    width: 350px;
+    max-width: 300px;
+    height: 200px; /* Increased height for the embedded player */
+}
+
+/* Error message style */
+h3 {
+    color: #e74c3c; /* Red for errors */
+    font-size: 18px;  /* Bigger text for better visibility */
+    font-weight: normal;
+    margin-top: 20px;
+    line-height: 1.5;
+}
+
+/* Optional: loading indicator */
+.loading {
+    font-size: 20px;
+    color: #3498db; /* Blue for loading */
+    font-weight: bold;
+    margin-top: 20px;
+    line-height: 1.5;
+}

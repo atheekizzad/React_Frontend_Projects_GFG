@@ -1,0 +1,55 @@
+/* MovieCard.css */
+
+.movie-list-container {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 20px;
+  padding: 20px;
+  justify-items: center;
+}
+.main{
+    background-color: #2a0353;
+    padding: 10px;
+}
+.main h1{
+    color: #ffffff;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    padding: 30px;
+}
+.search-bar {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 20px 0;
+}
+
+.search-bar input {
+  padding: 20px;
+  font-size: 16px;
+  width: 350px;
+  border: 1px solid #ccc;
+  border-right: none; /* remove right border to combine */
+  border-radius: 17px; /* round left corners */
+  outline: none;
+  box-sizing: border-box;
+}
+
+.search-bar button {
+  padding: 20px;
+  font-size: 16px;
+  margin-left: 10px;
+  background-color: #e20665;
+  color: white;
+  border: 1px solid #e20665;
+  border-radius: 17px; /* round right corners */
+  cursor: pointer;
+  box-sizing: border-box;
+  height: relative;
+  transition: background-color 0.3s ease;
+}
+
+.search-bar button:hover {
+  background-color: #f6ee09;
+  border: 1px solid  #f6ee09;
+}
+

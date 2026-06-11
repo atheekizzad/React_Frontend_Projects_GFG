@@ -1,0 +1,87 @@
+/* Trailer.css */
+.body{
+    background-color: #121212;
+}
+.trailer-container {
+  width: 100%;
+  margin: 2rem auto;
+  padding:20px;
+  background-color: #121212;
+  color: #e0e0e0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  border-radius: 10px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.8);
+}
+
+.trailer-poster {
+  width: 100%;
+  max-width: 350px;
+  border-radius: 8px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.7);
+  float: left;
+  margin-right: 1.5rem;
+  margin-bottom: 1rem;
+  object-fit: cover;
+}
+
+.details-list {
+  overflow: hidden; /* Clear floats */
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem 1.5rem;
+  font-size: 0.95rem;
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+  font-weight: bold;
+}
+
+.details-list p {
+  flex: 1 1 45%;
+  margin: 0;
+  line-height: 1.9;
+}
+
+.details-list p strong {
+  color: #00bcd4;
+}
+
+.trailer-plot {
+  clear: both;
+  margin: 1.5rem 0 2rem;
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #cfd8dc;
+}
+
+.trailer-iframe {
+  display: block;
+  max-width: 100%;
+  width: 700px;
+  height: 420px;
+  margin: 0 auto;  /* Center horizontally */
+  border-radius: 10px;
+  box-shadow: 0 0 30px #00bcd4aa;
+  border: none;
+  transition: box-shadow 0.3s ease;
+}
+
+.trailer-iframe:hover {
+  box-shadow: 0 0 50px #00bcd4ff;
+}
+
+@media (max-width: 700px) {
+  .trailer-poster {
+    float: none;
+    display: block;
+    margin: 0 auto 1rem;
+    max-width: 100%;
+  }
+
+  .details-list p {
+    flex: 1 1 100%;
+  }
+
+  .trailer-iframe {
+    width: 100%;        /* Full width on small screens */
+    height: 280px;      /* Shorter height */
+  }
+}

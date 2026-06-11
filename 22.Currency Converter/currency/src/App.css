@@ -1,0 +1,161 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(to right, #f2f4f8, #dfe9f3);
+    color: #333;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  .App {
+    max-width: 600px;
+    margin: 40px auto;
+    background: #fff;
+    padding: 2rem;
+    border-radius: 16px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+    text-align: center;
+  }
+  
+  input[type="number"] {
+    width: 100%;
+    padding: 0.8rem;
+    font-size: 1rem;
+    border: 2px solid #ddd;
+    border-radius: 10px;
+    margin-bottom: 1rem;
+    outline: none;
+    transition: border-color 0.3s ease;
+  }
+  
+  input[type="number"]:focus {
+    border-color: #0d6efd;
+  }
+  
+  h3, h2 {
+    margin: 1rem 0 0.5rem;
+    font-weight: 600;
+  }
+  
+  button {
+    margin: 0.5rem;
+    padding: 0.6rem 1.2rem;
+    background-color: #0d6efd;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+  }
+  
+  button:hover {
+    background-color: #0b5ed7;
+    transform: translateY(-2px);
+  }
+  
+  button svg {
+    font-size: 1.2rem;
+    vertical-align: middle;
+  }
+  
+  .react-dropdown-select {
+    width: 100%;
+    margin-bottom: 1rem;
+  }
+  
+  ul {
+    list-style: none;
+    padding-left: 0;
+  }
+  
+  li {
+    background: #f1f3f5;
+    margin: 0.5rem 0;
+    padding: 0.6rem 1rem;
+    border-radius: 10px;
+    font-size: 0.95rem;
+    text-align: left;
+  }
+  
+  h3[role="alert"] {
+    color: red;
+    margin: 1rem 0;
+  }
+  
+  .output {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px;
+    font-size: 1.2rem;
+    font-weight: 500;
+  }
+  
+  .output h3 {
+    margin: 0 10px;
+  }
+  
+  .output .amount {
+    font-weight: bold;
+  }
+  
+  .output .result {
+    font-size: 1.4rem;
+    font-weight: bold;
+    color: #007bff;
+  }
+  
+  .flag {
+    width: 30px;  /* Adjusted flag size */
+    height: 20px;
+    object-fit: contain;
+    vertical-align: middle;
+  }
+  /* Custom Dropdown Styles */
+
+.my-dropdown {
+    width: 220px;
+    font-family: 'Segoe UI', sans-serif;
+    font-size: 16px;
+    margin: 10px 190px;
+  }
+  
+  .my-control {
+    background-color: #f9fafb;
+    border: 2px solid #d1d5db;
+    border-radius: 10px;
+    padding: 10px 14px;
+    cursor: pointer;
+    transition: border-color 0.2s ease-in-out, background-color 0.2s ease-in-out;
+  }
+  
+  .my-control:hover {
+    border-color: #3b82f6;
+    background-color: #eff6ff;
+  }
+  
+  .my-menu {
+    background-color: #ffffff;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    margin-top: 5px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    z-index: 1000;
+  }
+  
+  .my-menu .Dropdown-option {
+    padding: 10px;
+    cursor: pointer;
+    color: #1f2937;
+  }
+  
+  .my-menu .Dropdown-option:hover {
+    background-color: #f3f4f6;
+  }
+  
+  .my-menu .Dropdown-option.is-selected {
+    background-color: #93c5fd;
+    color: #1e3a8a;
+  }
+  

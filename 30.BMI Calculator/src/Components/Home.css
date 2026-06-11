@@ -1,0 +1,63 @@
+.home-container {
+  text-align: center;
+  padding: 4rem 2rem;
+  background-color: #ffffff00;
+
+  min-height: 100vh; /* ensure full height */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center; /* center vertically */
+  box-sizing: border-box;
+}
+
+
+.home-container h1 {
+  font-size: 2.5rem;
+  color: #ffffff;
+  margin-bottom: 2rem;
+}
+
+.link-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  justify-content: center;
+}
+.home-container img {
+  max-width: 300px;      /* Limit max size */
+  width: 80vw;           /* Responsive width up to 80% of viewport */
+  height: auto;          /* Maintain aspect ratio */
+  margin-bottom: 2rem;   /* Space below image */
+  border-radius: 12px;   /* Optional: rounded corners */
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15); /* subtle shadow */
+}
+
+.link-button {
+  background-color: #3d088d;
+  color: white;
+  padding: 14px 28px;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.link-button:hover {
+  background-color: #340979;
+  transform: translateY(-2px);
+}
+
+/* Responsive adjustments */
+@media (max-width: 600px) {
+  .home-container h1 {
+    font-size: 2rem;
+  }
+
+  .link-button {
+    padding: 12px 20px;
+    font-size: 0.95rem;
+  }
+}
